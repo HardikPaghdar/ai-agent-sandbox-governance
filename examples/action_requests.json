@@ -1,0 +1,5 @@
+[
+  {"actor":"support-agent","tool":"crm","operation":"read","resource":"customer/C-104","reason":"Check current account status"},
+  {"actor":"sales-agent","tool":"crm","operation":"update","resource":"customer/C-104","reason":"Update account owner after review"},
+  {"actor":"support-agent","tool":"email","operation":"send","resource":"customer/C-104","reason":"Send service resolution summary"}
+]
